@@ -7,3 +7,4 @@ api/movies_api/movies.json
 Data_Analysis_Visualization/data
 Data_Analysis_Visualization/demo*.ipynb
 Data_Analysis_Visualization/test.ipynb
+Machine_Learning_Deep_Learning/*/*.csv
