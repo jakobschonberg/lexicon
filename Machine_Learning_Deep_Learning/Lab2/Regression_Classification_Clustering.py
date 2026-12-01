@@ -87,7 +87,6 @@ print(x.columns)
 x_scaled = scaler.fit_transform(x)
 model = KMeans(n_clusters=3, n_init=10, random_state=42)
 y_kmeans = model.fit(x_scaled)
-#print(x_scaled[:1,0])
 churn['group'] = model.labels_
 print('orders_last_year\n')
 print(churn.groupby('group')['orders_last_year'].describe())
