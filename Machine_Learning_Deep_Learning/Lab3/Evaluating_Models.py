@@ -132,10 +132,10 @@ Since more data was used for training/testing we expect the resulting model to b
 
 #11
 '''
-a - Could be OK (to be safe make it a Date not an exact DateTime)
+a - Could be OK (a bit safer if we make it a Date not an exact DateTime, but still questionable, why do we need it?)
 b - Leak (especially bad if it's a small city) 
 c - OK
-d - Leak (depends what you mean by payment method, if you mean payment details then that's sure a Leak, if you just mean payment type then maybe it could be ok)
+d - Leak (depends what you mean by payment method, if you mean payment details then that's for sure a Leak, if you just mean payment type then maybe it could be ok)
 '''
 
 #12
